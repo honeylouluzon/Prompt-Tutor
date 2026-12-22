@@ -4,9 +4,6 @@
 
 Prompt Tutor is a powerful tool designed to help users create, improve, and evaluate prompts across various AI models. It supports advanced scoring mechanisms, detailed feedback, and interactive learning to master the art of crafting effective prompts.
 
-**[Live Preview](https://htmlpreview.github.io/?https://github.com/honeylouluzon/Prompt-Tutor/blob/main/index.html)**  
-**[GitHub Page](https://honeylouluzon.github.io/Prompt-Tutor/)**
-
 ---
 
 ## Features
